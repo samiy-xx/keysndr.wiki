@@ -4,7 +4,7 @@ Configuration for app will be created in %localappdata%\Keysndr\keysndr.conf
  
 ### Create a folder for data
 
-Create a data folder where KeySndr will save input configurations.
+Create a data folder where KeySndr will save input configurations, scripts and web views.
 This will be needed in the management portal, after installer has run and server has been started.
 
 ### Installer
