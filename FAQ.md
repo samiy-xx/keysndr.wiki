@@ -12,3 +12,11 @@ Originally this used to be a async sockets based client and server, with all the
 This wasn't so much fun, and adding more configuration options to the server application by creating all sorts of Winforms user controls was not that cool either.
 
 So, the current version has an management portal written with Angular, much more fun.
+
+### Bugs?
+
+Plenty
+
+### v1.0.0
+
+Eventually
