@@ -1,3 +1,14 @@
 ### Why is exe file publisher unknown (Trouble with UAC)
 
 Because i do not make any money with this and don't see any reason to spend money to buy a code signing certificate
+
+### Why does this app exist?
+
+I like playing Elite: Dangerous and thought it would be fun to try create my own app for sending keyboard inputs.
+
+### Legacy apps?
+
+Originally this used to be a async sockets based client and server, with all the configuration made in the android client.
+This wasn't so much fun, and adding more configuration options to the server application by creating all sorts of Winforms user controls was not that cool either.
+
+So, the current version has an management portal written with Angular, much more fun.
