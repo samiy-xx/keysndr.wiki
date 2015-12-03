@@ -10,7 +10,6 @@ The code size cannot exceed a set size and currently, after upgrading android su
 
 Use the new Android client and server :)
 
-´´´
-   C#
+```C#
    var b = new Object();
-´´´
+```
