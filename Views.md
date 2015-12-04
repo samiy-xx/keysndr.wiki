@@ -1,1 +1,1 @@
-### Tutorial soon&tm;
+### Tutorial soon(tm)
