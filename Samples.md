@@ -10,6 +10,15 @@
 * Set Use current foregorund window
 * Create a single action with a name "SampleAction"
 * Create a sequence that presses Esc and Left Control modifier
+* Save configuration
+
+In your DATAROOT\Web\Views should now be a folder called "Sample1"
+
+* Enter the folder
+* Download jquery and place it in this folder (jquery-1.11.3 used in this sample)
+* Create index.html in the folder and paste the code below
+
+Now, from the management portal press "Open" for the Sample1 view
 
 ```HTML
    <!DOCTYPE html>
