@@ -4,13 +4,12 @@
 
 ### Jquery view sample using simple button
 
-Create a view configuration with a name "Sample1"
-
-Set View path to "Sample1"
-
-Create a single action with a name "SampleAction"
-
-Create a sequence that presses Esc and Left Control modifier
+* Create a view configuration
+* Set Config name to "Sample1"
+* Set Path to view to "Sample1"
+* Set Use current foregorund window
+* Create a single action with a name "SampleAction"
+* Create a sequence that presses Esc and Left Control modifier
 
 ```HTML
    <!DOCTYPE html>
