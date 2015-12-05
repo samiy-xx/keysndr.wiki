@@ -66,3 +66,7 @@ Now, from the management portal press "Open" for the Sample1 view
 </body>
 </html>
 ```
+
+Try modifying the sample by adding more buttons and more actions
+
+Add css and use some other elements than just buttons
