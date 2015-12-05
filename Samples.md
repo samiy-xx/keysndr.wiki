@@ -1,9 +1,16 @@
-### Samples
+## Samples
 
-### View sample(s)
+## View sample(s)
 
-Jquery sample
+### Jquery view sample using simple button
 
+Create a view configuration with a name "Sample1"
+
+Set View path to "Sample1"
+
+Create a single action with a name "SampleAction"
+
+Create a sequence that presses Esc and Left Control modifier
 
 ```HTML
    <!DOCTYPE html>
