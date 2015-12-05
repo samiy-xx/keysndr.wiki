@@ -9,7 +9,6 @@ test
     <meta name="viewport" content="width=device-width, user-scalable=no initial-scale=1" />
     <meta name="viewport" content="height=device-height, user-scalable=no initial-scale=1"/>
     <title>Sample1</title>
-    <link rel="SHORTCUT ICON" href="media/favicon.ico" />
     <script src="jquery-1.11.3.js"></script>
 </head>
 <body>
