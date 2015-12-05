@@ -34,9 +34,10 @@ Now, from the management portal press "Open" for the Sample1 view
 	<button id="button" data-action="SampleAction">Sample Button</button>
 	
 	<script>
+                var configName = "Sample1";
 		var config = null;
 		$(document).ready(function() {
-			$.get( "/api/action/getconfiguration?name=Sample1", function( response ) { 
+			$.get( "/api/action/getconfiguration?name="+ configName, function( response ) { 
 				config = response.content;
 			});
 		});
