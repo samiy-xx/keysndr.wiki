@@ -23,3 +23,7 @@ function executionCallback() {
 	
 }
 ```
+
+execute() will be called by the engine and expects you to return true or false, true for script done and false if you want to rerun the script.
+
+executionCallback() is called each time execute() is finished
