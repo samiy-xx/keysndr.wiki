@@ -1,5 +1,8 @@
 ### Simple script
 
+Note: This scripting part is not done, and can be quite buggy.
+
+
 In the Scripts page, click "Add script".
 
 Add a name for the script, and add source file(s) by clicking "Add source".
