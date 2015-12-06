@@ -1,6 +1,6 @@
 ### Simple script
 
-Note: This scripting part is not done, and can be quite buggy.
+****Note: This scripting part is not done, and can be quite buggy.
 
 
 In the Scripts page, click "Add script".
