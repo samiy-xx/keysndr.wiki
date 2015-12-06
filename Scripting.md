@@ -29,3 +29,16 @@ function executionCallback() {
 execute() will be called by the engine and expects you to return true or false, true for script done and false if you want to rerun the script.
 
 executionCallback() is called each time execute() is finished
+
+### Methods available
+
+```js
+var action = createAction();
+var sequence1 = createSequenceFromString(200, "Tab"); //Keep key down for ms, Name of the key
+var sequence2 = createSequenceFromInt(200, 69) // Keep key down for ms, int value of the key
+appendSequence(action, sequence1);
+appendSequence(action, sequence2); // Adds the 2 sequences in the action
+
+sendInput(action); // Sends the action
+
+```
