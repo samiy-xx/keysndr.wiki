@@ -12,3 +12,12 @@ Press save.
 
 You can now find the script entry, folder and js files from DATAROOT\Scripts.
 
+```js
+function execute() {
+	return true;
+}
+
+function executionCallback() {
+	
+}
+```
