@@ -12,6 +12,8 @@ Press save.
 
 You can now find the script entry, folder and js files from DATAROOT\Scripts.
 
+The .js file you intend to be your main "executable" needs to have these 2 methdods
+
 ```js
 function execute() {
 	return true;
