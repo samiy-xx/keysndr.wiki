@@ -46,3 +46,9 @@ sendInput(action); // Sends the action
 sendString("Message", 200);
 
 ```
+
+### Use the script
+
+When editing/creating an action. Right next to the "add sequence" button is also a "add script" button. Click that and select the script you created.
+
+The script is run when the action is executed.
