@@ -22,9 +22,9 @@ function execute() {
 }
 ```
 
-When done, call this.
+When done you can call this.
 ```js
-executionCallback(false) // true = request rerun of the script.
+executionCallback(true) // true = request rerun of the script.
 ```
 
 execute() will be called by the engine when  it's run.
