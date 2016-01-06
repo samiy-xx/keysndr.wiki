@@ -20,19 +20,22 @@ The .js file you intend to be your main "executable" needs to have these 2 methd
 function execute() {
 	return true;
 }
-
-function executionCallback() {
-	
-}
 ```
 
 execute() will be called by the engine and expects you to return true or false, true for script done and false if you want to rerun the script.
 
-executionCallback() is called each time execute() is finished
-
 ### Methods available
 
+See https://github.com/samiy-xx/keysndr/blob/master/Portal/scripts/app/keys.js for possible keys
+
 ```js
+
+pause(1000); //pause for 1000 milliseconds 
+sendInput("TAB"); // Sends tab key
+moveMouse(5, 5); // Move mouse cursor to absolute position x, y
+moveMouseRelative(5, 5); // Moves mouse relative x, y from current position
+clickMouse(1, 100); // Click button and keep down for 100 milliseconds. 1 = left, 2 = right, 3 = middle
+
 var action = createAction();
 var sequence1 = createSequenceFromString(200, "Tab"); //Keep key down for ms, Name of the key
 var sequence2 = createSequenceFromInt(200, 69) // Keep key down for ms, int value of the key
@@ -40,7 +43,7 @@ var sequence3 = createStringAction("Some message here", 200); // String message,
 appendSequence(action, sequence1);
 appendSequence(action, sequence2); 
 appendSequence(action, sequence3);// Adds the 3 sequences in the action
-sendInput(action); // Sends the action
+sendInputAction(action); // Sends the action
 
 // Just sending a string message without creating action and sequences separately
 sendString("Message", 200);
