@@ -14,7 +14,7 @@ Press save.
 
 You can now find the script entry, folder and js files from DATAROOT\Scripts.
 
-The .js file you intend to be your main "executable" needs to have these 2 methdods
+The .js file you intend to be your main "executable" needs to have this methdod
 
 ```js
 function execute() {
@@ -27,7 +27,7 @@ When done, call this.
 executionCallback(false) // true = request rerun of the script.
 ```
 
-execute() will be called by the engine and expects you to return true or false, true for script done and false if you want to rerun the script.
+execute() will be called by the engine when  it's run.
 
 ### Methods available
 
@@ -36,7 +36,7 @@ See https://github.com/samiy-xx/keysndr/blob/master/Portal/scripts/app/keys.js f
 ```js
 
 pause(1000); //pause for 1000 milliseconds 
-sendInput("TAB"); // Sends tab key
+sendInput("Tab"); // Sends tab key
 moveMouse(5, 5); // Move mouse cursor to absolute position x, y
 moveMouseRelative(5, 5); // Moves mouse relative x, y from current position
 clickMouse(1, 100); // Click button and keep down for 100 milliseconds. 1 = left, 2 = right, 3 = middle
@@ -55,6 +55,23 @@ sendString("Message", 200);
 
 ```
 
+### Libs included in scripting engine
+
+C# System namespace, KeySndr.Base and KeySndr.Common
+
+Interval like functionality
+```js
+var Utils = importNamespace("KeySndr.Base.JsUtils");
+var timer = new Utils.JsTimer();
+var timesRun = 0;
+timer.Tick(function() {
+   sendInput("Tab");
+   if (timesRun == 5) {
+      timer.Stop();
+   }
+});
+timer.Start(0, 400); // Delay to start, interval. Milliseconds
+```
 ### Use the script
 
 When editing/creating an action. Right next to the "add sequence" button is also a "add script" button. Click that and select the script you created.
