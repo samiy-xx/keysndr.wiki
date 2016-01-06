@@ -69,6 +69,7 @@ timer.Tick(function() {
    if (timesRun == 5) {
       timer.Stop();
    }
+   timesRun++;
 });
 timer.Start(0, 400); // Delay to start, interval. Milliseconds
 ```
