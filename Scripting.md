@@ -18,8 +18,13 @@ The .js file you intend to be your main "executable" needs to have these 2 methd
 
 ```js
 function execute() {
-	return true;
+	
 }
+```
+
+When done, call this.
+```js
+executionCallback(false) // true = request rerun of the script.
 ```
 
 execute() will be called by the engine and expects you to return true or false, true for script done and false if you want to rerun the script.
