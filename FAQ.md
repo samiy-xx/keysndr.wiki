@@ -8,7 +8,7 @@ If the game/app you are trying to control runs as admin, try running the KeySndr
 
 ### Why does this app exist?
 
-I like playing Elite: Dangerous and thought it would be fun to try create my own app for sending keyboard inputs.
+I like playing Elite: Dangerous and thought it would be fun to try create my own app for sending keyboard and mouse inputs.
 
 ### Legacy client/server?
 
