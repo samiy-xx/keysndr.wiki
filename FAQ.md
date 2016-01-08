@@ -10,7 +10,7 @@ If the game/app you are trying to control runs as admin, try running the KeySndr
 
 I like playing Elite: Dangerous and thought it would be fun to try create my own app for sending keyboard inputs.
 
-### Legacy apps?
+### Legacy client/server?
 
 Originally this used to be a async sockets based client and server, with all the configuration made in the android client.
 This wasn't so much fun, and adding more configuration options to the server application by creating all sorts of Winforms user controls was not that cool either.
