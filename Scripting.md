@@ -48,6 +48,13 @@ log("message");
 pause(1000); //pause for 1000 milliseconds 
 
 /*
+* Notify scripting engine that script is finished
+* executionCallback(bool)
+* boolean false for no rerun required, try for rerun required
+*/
+executionCallback(true);
+
+/*
 * Sending a key asynchronously
 * sendInput(string, int, func);
 * key to send, keep key down for milliseconds, callback
@@ -63,12 +70,29 @@ sendInput("Tab", 50, function() {
 */
 sendInputSync("Tab", 50);
 
+/*
+* Sending a string asynchronously
+* sendString(string, int, func);
+* string to send, keep each key down for milliseconds, callback
+*/
+sendString("Message", 200, function() {
+  // Do something
+});
+
+/*
+* Sending a string synchronously
+* string to send, keep key down for milliseconds
+* sendStringSync(string, int)
+*/
+sendStringSync("Message", 200);
+
+
 moveMouse(5, 5); // Move mouse cursor to absolute position x, y
 moveMouseRelative(5, 5); // Moves mouse relative x, y from current position
 clickMouse(1, 100); // Click button and keep down for 100 milliseconds. 1 = left, 2 = right, 3 = middle
 
-// Just sending a string message without creating action and sequences separately
-sendString("Message", 200);
+
+
 
 ```
 
