@@ -55,6 +55,15 @@ pause(1000); //pause for 1000 milliseconds
 executionCallback(true);
 
 /*
+* Get a color on screen at given x and y position
+* getPixelColor(int, int);
+* x and y positions on the screen
+* returns array [int, int, int, int] Red, Green, Blue, Alpha in range 0 - 255
+* var redChannel = getPixelColor(50, 50)[0];
+*/
+getPixelColor(50, 50);
+
+/*
 * Sending a key asynchronously
 * sendInput(string, int, func);
 * key to send, keep key down for milliseconds, callback
@@ -86,11 +95,37 @@ sendString("Message", 200, function() {
 */
 sendStringSync("Message", 200);
 
+/*
+* Move mouse cursor to absolute position
+* moveMouse(int, int);
+* x and y on screen
+*/
+moveMouse(5, 5);
 
-moveMouse(5, 5); // Move mouse cursor to absolute position x, y
+/*
+* Move mouse cursor relatively from current position
+* moveMouseRelative(int, int);
+* x and y from your current mouse cursor position
+*/
 moveMouseRelative(5, 5); // Moves mouse relative x, y from current position
-clickMouse(1, 100); // Click button and keep down for 100 milliseconds. 1 = left, 2 = right, 3 = middle
 
+/*
+* Click mouse button asynchronously
+* clickMouse(int, int, func);
+* mouse button, keep mouse button down for milliseconds, callback
+* 1 = left, 2 = right, 3 = middle
+*/
+clickMouse(1, 100, function() {
+  // Do something
+});
+
+/*
+* Click mouse button synchronously
+* clickMouseSync(int, int);
+* mouse button, keep mouse button down for milliseconds
+* 1 = left, 2 = right, 3 = middle
+*/
+clickMouseSync(1, 100);
 
 
 
