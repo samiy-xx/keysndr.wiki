@@ -1,4 +1,4 @@
-### Why is exe file publisher unknown (Trouble with UAC)
+### Why is exe file publisher unknown (Trouble with UAC or antivirus software)
 
 Because i do not make any money with this and don't see any reason to spend money to buy a code signing certificate
 
