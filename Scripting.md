@@ -34,21 +34,38 @@ execute() will be called by the engine when  it's run.
 See https://github.com/samiy-xx/keysndr/blob/master/Portal/scripts/app/keys.js for possible keys
 
 ```js
+/*
+* Write a message to log
+* log(string);
+*/
+log("message");
 
+/*
+* Pause script execution
+* pause(int)
+* milliseconds
+*/
 pause(1000); //pause for 1000 milliseconds 
-sendInput("Tab"); // Sends tab key
+
+/*
+* Sending a key asynchronously
+* sendInput(string, int, func);
+* key to send, keep key down for milliseconds, callback
+*/
+sendInput("Tab", 50, function() {
+   // Do something
+});
+
+/*
+* Sending a key synchronously
+* key to send, keep key down for milliseconds
+* sendInputSync(string, int)
+*/
+sendInputSync("Tab", 50);
+
 moveMouse(5, 5); // Move mouse cursor to absolute position x, y
 moveMouseRelative(5, 5); // Moves mouse relative x, y from current position
 clickMouse(1, 100); // Click button and keep down for 100 milliseconds. 1 = left, 2 = right, 3 = middle
-
-var action = createAction();
-var sequence1 = createSequenceFromString(200, "Tab"); //Keep key down for ms, Name of the key
-var sequence2 = createSequenceFromInt(200, 69) // Keep key down for ms, int value of the key
-var sequence3 = createStringAction("Some message here", 200); // String message, Keep each key down for ms
-appendSequence(action, sequence1);
-appendSequence(action, sequence2); 
-appendSequence(action, sequence3);// Adds the 3 sequences in the action
-sendInputAction(action); // Sends the action
 
 // Just sending a string message without creating action and sequences separately
 sendString("Message", 200);
