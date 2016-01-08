@@ -82,18 +82,19 @@ sendInputMod("Escape", ["LControlKey"], 50, function() {
 });
 
 /*
+* Sending a key synchronously
+* key to send, keep key down for milliseconds
+* sendInputSync(string, int)
+*/
+sendInputSync("Escape", 50);
+
+/*
 * Sending a key and modifiers synchronously
 * key to send, modifier keys, keep key down for milliseconds
 * sendInputModSync(string, string[], int)
 */
 sendInputModSync("Escape", ["LControlKey"], 50);
 
-/*
-* Sending a key synchronously
-* key to send, keep key down for milliseconds
-* sendInputSync(string, int)
-*/
-sendInputSync("Escape", 50);
 /*
 * Sending a string asynchronously
 * sendString(string, int, func);
