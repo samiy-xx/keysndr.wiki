@@ -64,6 +64,14 @@ executionCallback(true);
 getPixelColor(50, 50);
 
 /*
+* Get window rectangle properties
+* getWindowRectangle()
+* return s array [int, int, int, int] Top, Left, Right, Bottom
+* var windowX = getWindowRectangle()[0];
+*/
+getWindowRectangle();
+
+/*
 * Sending a key asynchronously
 * sendInput(string, int, func);
 * key to send, keep key down for milliseconds, callback
