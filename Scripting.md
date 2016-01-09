@@ -66,7 +66,7 @@ getPixelColor(50, 50);
 /*
 * Get window rectangle properties
 * getWindowRectangle()
-* return s array [int, int, int, int] Left, Top, Right, Bottom
+* returns array [int, int, int, int] Left, Top, Right, Bottom
 * var windowX = getWindowRectangle()[0];
 */
 getWindowRectangle();
