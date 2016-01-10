@@ -27,7 +27,9 @@ Plus many others
 
 By default, the webserver listens to port 45889 on your PC at all available interfaces
 
-http://localhost:45889/manage/index.html for the admin interface
+http://localhost:45889/manage/ for the admin interface
+
+http://localhost:45889/ for a list of usable configurations
 
 With the admin, you can create new configurations. Available are grid based configurations and new html view based configurations that allow more visual customisation.
 
