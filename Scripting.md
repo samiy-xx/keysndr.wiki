@@ -156,7 +156,8 @@ clickMouseSync(1, 100);
 ```
 ### Script input
 
-Access script input from script
+Access script input from script.
+Inputs can be defined in management portal for each script.
 ```js
 function execute() {
     log("width = " + getParameterValue("width"));
