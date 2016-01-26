@@ -11,7 +11,7 @@ function execute() {
 
 ```js
 var Utils = importNamespace("KeySndr.Base.JsUtils");
-// TEst
+
 function execute() {
     log(getPixelColor(50, 500)[0]);
     log(getPixelColor(50, 500)[1]);
