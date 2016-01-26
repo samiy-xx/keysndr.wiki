@@ -1,3 +1,12 @@
+### Open start menu
+
+```js
+function execute() {
+    sendInputMod("Escape", ["LControlKey"], 200, function() {
+        log("Opened");  
+    });
+}
+```
 ### Test script
 
 ```js
