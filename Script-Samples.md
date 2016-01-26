@@ -1,5 +1,6 @@
 ### Test script
 
+```js
 var Utils = importNamespace("KeySndr.Base.JsUtils");
 // TEst
 function execute() {
@@ -60,3 +61,4 @@ function doLoop() {
 	pause(500);
 	timer.Start(0, 10); 
 }
+```
