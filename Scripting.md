@@ -154,7 +154,24 @@ clickMouseSync(1, 100);
 
 
 ```
+### Script input
 
+Access script input from script
+```js
+function execute() {
+    log("width = " + getParameterValue("width"));
+    log("height = " + getParameterValue("height"));
+}
+
+function getParameterValue(k) {
+    for (var i = 0; i < scriptParameters.length; i++) {
+        var p = scriptParameters[i];
+        if (p.key === k)
+            return p.value;
+    }
+    return null;
+}
+```
 ### Libs included in scripting engine
 
 C# System namespace, KeySndr.Base and KeySndr.Common
