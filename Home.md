@@ -5,8 +5,9 @@ KeySndr is a server software for receiving signals from client applications and 
 ### Client
 
 * [KeySndr Android] client
-* Windows Phone 8.1 client eventually (maybe)
 * Modern Browser on any device. ie. dont try with older IE versions
+* Windows Phone 8.1 client eventually (maybe)
+
 
 ### Releases
 
