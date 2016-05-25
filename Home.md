@@ -43,7 +43,7 @@ Example view configuration coming soon.
 
 ### Installation
 
-The [Installer] will install the app to program files.
+The Installer will install the app to program files.
 
 Installer and the application exe are not signed and will cause all sorts of warnings from UAC and other defender applications.
 
