@@ -8,4 +8,4 @@ Media keys (Volume up, down, mute etc...) work, if the process target is set to 
 
 Starting from server version 1.0.0, you can override the configuration wide process target for each input you create.
 
-You can set the configuration wide process target to a game of your choice, and then set process target separately on a volume input, by choosing Yes on Override process and No on Bring to foreground.
+You can set the configuration wide process target to a game of your choice, and then set process target separately on a volume input, by choosing Yes on Override process, No on Bring to foreground and target for example Idle process.
