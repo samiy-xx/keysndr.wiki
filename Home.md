@@ -1,6 +1,6 @@
 # KeySndr
 
-KeySndr is a server software for receiving signals from client applications and transforming these into keyboard input to be used in creating macros for games or other apps.
+KeySndr is a server software for receiving signals from client applications and transforming these into keyboard input to be used in creating macros for games or other applications on Windows operating system.
 
 ### Client
 
