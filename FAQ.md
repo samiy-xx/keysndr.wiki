@@ -21,6 +21,3 @@ So, the current version has an management portal written with Angular, much more
 
 Plenty
 
-### v1.0.0
-
-Eventually
